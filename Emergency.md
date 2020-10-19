@@ -1,0 +1,1 @@
+Emergency → A disruptive situation that transforms the expected course of an event. Both personal and collective relationships become affected, altering what is considered a normal experience.
